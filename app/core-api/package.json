@@ -1,0 +1,30 @@
+{
+  "name": "@architectiq/core-api",
+  "version": "1.0.0",
+  "description": "ArchitectIQ Core API — auth, XP, streaks, leaderboard",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "db:migrate": "node -e \"require('./src/db/migrate')\"",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "@clerk/fastify": "^1.0.0",
+    "fastify": "^4.27.0",
+    "@fastify/cors": "^9.0.1",
+    "@fastify/helmet": "^11.1.1",
+    "@fastify/rate-limit": "^9.1.0",
+    "@fastify/redis": "^6.1.1",
+    "pg": "^8.11.5",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "@types/pg": "^8.11.6",
+    "tsx": "^4.11.0",
+    "typescript": "^5.4.5"
+  }
+}

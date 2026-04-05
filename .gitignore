@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.env
+credentials.json
+token.json
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Temp / generated
+tmp/
+.tmp/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
